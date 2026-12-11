@@ -1,0 +1,8 @@
+include:
+  - board: nice_nano_v2
+    shield: nibble
+    artifact-name: Nibble65
+  - board: nice_nano_v2
+    shield: nibble
+    artifact-name: Nibble65-Isolated-Blue
+    cmake-args: -DCONFIG_NIBBLE_BIG_LED_BLUE=y

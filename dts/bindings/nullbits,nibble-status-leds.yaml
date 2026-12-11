@@ -1,0 +1,14 @@
+description: Individually wired Big RGB LED channels for the Nibble status module
+
+compatible: "nullbits,nibble-status-leds"
+
+properties:
+  red-gpios:
+    type: phandle-array
+    required: true
+  green-gpios:
+    type: phandle-array
+    required: true
+  blue-gpios:
+    type: phandle-array
+    required: true

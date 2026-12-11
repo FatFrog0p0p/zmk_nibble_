@@ -1,0 +1,9 @@
+config NIBBLE_STATUS
+    bool "Nibble OLED and Big LED status"
+    depends on ZMK_BLE && ZMK_USB && ZMK_BATTERY_REPORTING && ZMK_HID_INDICATORS
+    depends on DISPLAY && GPIO
+
+config NIBBLE_BIG_LED_BLUE
+    bool "Enable the isolated P1.02 Big LED blue channel"
+    depends on NIBBLE_STATUS
+    default n
